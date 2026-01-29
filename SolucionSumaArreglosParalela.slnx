@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SolucionSumaArreglosParalela/SolucionSumaArreglosParalela.vcxproj" Id="bf2373bf-8153-4be8-a52e-fd91b6a00fa2" />
+</Solution>
